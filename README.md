@@ -17,16 +17,6 @@ This scraper allows you to extract key product data (like titles, prices, rating
 
 ---
 
-## 🌿 Branch Structure
-
-This project is organized into four development branches, each representing a major step in the project’s lifecycle:
-
-- `scraper_001`: sets up the environment and clean folder architecture (no scraper code yet)
-- `scraper_002`: implements the scraping pipeline and controller logic
-- `scraper_003`: adds the Streamlit user interface for interacting with the scraper
-- `scraper_004`: prepares the branch for optional LLM integration to enhance functionality
-
-Switching between branches lets you explore the project step by step and understand its evolution.
 
 ### 📁 Project Structure
 
@@ -65,13 +55,12 @@ amazon_scraper/
 ##### 🧪 Quickstart
 
 ### 1. Clone the repo
-
-git clone https://github.com/Aminedalhy/Scraper
+https://github.com/pandeyjiSDE/BargainBot.git
 ---
 
 ### 2. Create virtual environment
-conda create --name Scraper
-conda activate Scraper
+python -m venv venv
+.\venv\Scripts\Activate.bat
 
 ### 3. Install Dependencies
 
@@ -102,11 +91,3 @@ This project is for educational purposes. Scraping Amazon may violate their Term
 
 Use responsibly, and consider adding proxies or delays if scaling.
 
-
-
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/anumau011/Bargain-Bot.git
-git push -u origin main
