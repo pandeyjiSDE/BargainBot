@@ -8,9 +8,14 @@ from Agents.Agent_feedback import recommend_best_deal_with_ai
 # 🧱 Page setup
 st.set_page_config(page_title="Amazon Scraper", page_icon="🛍️", layout="centered")
 
-with open("styles/style.css") as f:
-    st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
-
+# ✅ Deployment-safe CSS loading
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+css_path = os.path.join(BASE_DIR, "styles", "style.css")
+if os.path.exists(css_path):
+    with open(css_path) as f:
+        st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
+else:
+    st.warning("⚠️ CSS file not found. Styling may not be applied.")
 
 # 🧾 Title
 st.markdown('<div class="title">🛍️ Amazon Product Scraper</div>', unsafe_allow_html=True)
